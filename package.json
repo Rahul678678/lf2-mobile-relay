@@ -1,0 +1,12 @@
+{
+  "name": "lf2-mobile-relay",
+  "version": "1.0.0",
+  "description": "Zero-dependency global WebSocket relay server for LF2 Mobile 2.0a multiplayer (Quick Match + 6-char Room Codes).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
